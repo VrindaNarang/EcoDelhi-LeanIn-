@@ -1,0 +1,162 @@
+[
+  {
+    "id": "70267ec5-8147-4e35-a6cb-d41195887b4e",
+    "date": "2025-01-01T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "plastic",
+    "weight_kg": 120,
+    "segregated": false
+  },
+  {
+    "id": "c96d4a21-50bf-452e-80b9-9a2c97ed8492",
+    "date": "2025-01-01T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "organic",
+    "weight_kg": 300,
+    "segregated": false
+  },
+  {
+    "id": "d952b4a3-6a76-4c87-ab87-f0c83051ad6d",
+    "date": "2025-01-02T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "paper",
+    "weight_kg": 80,
+    "segregated": false
+  },
+  {
+    "id": "a0ce10e3-2258-4617-9d91-1864cfcc9ef0",
+    "date": "2025-01-02T00:00:00.000Z",
+    "location": "Noida",
+    "waste_type": "metal",
+    "weight_kg": 45,
+    "segregated": false
+  },
+  {
+    "id": "d93cb6d5-6139-4eff-b22a-0ab2a7707bb1",
+    "date": "2025-01-03T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "ewaste",
+    "weight_kg": 20,
+    "segregated": false
+  },
+  {
+    "id": "c1214c61-189a-4317-ac3b-5efc161cb5ed",
+    "date": "2025-01-03T00:00:00.000Z",
+    "location": "Gurgaon",
+    "waste_type": "plastic",
+    "weight_kg": 150,
+    "segregated": false
+  },
+  {
+    "id": "8b23c4c6-353e-4e89-bc37-e27e5c6c7348",
+    "date": "2025-01-04T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "organic",
+    "weight_kg": 320,
+    "segregated": false
+  },
+  {
+    "id": "98653bad-7693-4c00-a8ec-90848be27778",
+    "date": "2025-01-04T00:00:00.000Z",
+    "location": "Noida",
+    "waste_type": "paper",
+    "weight_kg": 75,
+    "segregated": false
+  },
+  {
+    "id": "59e84b92-c15a-41a0-a81e-39a9bf602c8b",
+    "date": "2025-01-05T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "metal",
+    "weight_kg": 60,
+    "segregated": false
+  },
+  {
+    "id": "28f6269c-75bc-4914-b51d-b99d3d5a1235",
+    "date": "2025-01-05T00:00:00.000Z",
+    "location": "Gurgaon",
+    "waste_type": "ewaste",
+    "weight_kg": 25,
+    "segregated": false
+  },
+  {
+    "id": "6735c623-8aed-4a22-92f9-ae95ffde37be",
+    "date": "2025-01-06T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "plastic",
+    "weight_kg": 110,
+    "segregated": false
+  },
+  {
+    "id": "156cba0e-6a79-46f0-9bb3-97bfa4897aa5",
+    "date": "2025-01-06T00:00:00.000Z",
+    "location": "Noida",
+    "waste_type": "organic",
+    "weight_kg": 290,
+    "segregated": false
+  },
+  {
+    "id": "03a3aad7-f7ac-4377-8f6a-2c66b83352f2",
+    "date": "2025-01-07T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "paper",
+    "weight_kg": 95,
+    "segregated": false
+  },
+  {
+    "id": "7eeaa090-1519-414f-9dfb-cba3a434c404",
+    "date": "2025-01-07T00:00:00.000Z",
+    "location": "Gurgaon",
+    "waste_type": "metal",
+    "weight_kg": 55,
+    "segregated": false
+  },
+  {
+    "id": "7e58a503-3955-41b7-ba80-0f3180d65fd6",
+    "date": "2025-01-08T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "ewaste",
+    "weight_kg": 30,
+    "segregated": false
+  },
+  {
+    "id": "07a38374-7412-4e44-b9b5-8f78f930bda8",
+    "date": "2025-01-08T00:00:00.000Z",
+    "location": "Noida",
+    "waste_type": "plastic",
+    "weight_kg": 130,
+    "segregated": false
+  },
+  {
+    "id": "fa446c2b-7648-42d2-97d2-95de6757e327",
+    "date": "2025-01-09T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "organic",
+    "weight_kg": 310,
+    "segregated": false
+  },
+  {
+    "id": "ab83d0f3-6b38-4eb5-8bf1-094ea9056091",
+    "date": "2025-01-09T00:00:00.000Z",
+    "location": "Gurgaon",
+    "waste_type": "paper",
+    "weight_kg": 85,
+    "segregated": false
+  },
+  {
+    "id": "50048e6c-6245-4f5e-a360-a4663b9353ca",
+    "date": "2025-01-10T00:00:00.000Z",
+    "location": "Delhi",
+    "waste_type": "metal",
+    "weight_kg": 65,
+    "segregated": false
+  },
+  {
+    "id": "df159a8b-82d7-4253-a1e8-052fe4d47e8d",
+    "date": "2025-01-10T00:00:00.000Z",
+    "location": "Noida",
+    "waste_type": "ewaste",
+    "weight_kg": 35,
+    "segregated": false
+  }
+]

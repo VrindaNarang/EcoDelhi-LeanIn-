@@ -4,18 +4,17 @@ import { Recycle } from 'lucide-react';
 
 interface PieChartProps {
     data: {
-        waste_types: string[];
-        waste_percentages: number[];
-    };
+        name: string;
+        value: number;
+    }[];
 }
 
 const COLORS = ['#4ade80', '#22c55e', '#16a34a', '#15803d', '#166534', '#14532d'];
 
 export const PieChart2: React.FC<PieChartProps> = ({ data }) => {
-    const chartData = data.waste_types.map((name, index) => ({
-        name,
-        value: data.waste_percentages[index],
-    }));
+    // Calculate percentages for checking if we have data, or just use values directly
+    // The chart will handle values.
+    const chartData = data;
 
     return (
         <div className="bg-white rounded-lg shadow-lg p-6">
